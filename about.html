@@ -1,0 +1,243 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Our Story â€” Nooma Prapen, modern eatery & cafÃ© di Surabaya yang lahir dari cinta akan rasa dan ruang yang terasa seperti rumah." />
+  <title>About â€” Nooma Prapen</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages/about.css" />
+</head>
+<body>
+
+  <!-- â”€â”€ Navbar â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+  <nav class="navbar is-scrolled" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar__inner container">
+      <a href="index.html" class="navbar__logo">NOOMA</a>
+      <div class="navbar__links">
+        <a href="index.html"      class="navbar__link">Home</a>
+        <a href="menu.html"       class="navbar__link">Menu</a>
+        <a href="about.html"      class="navbar__link" aria-current="page">About</a>
+        <a href="event.html"      class="navbar__link">Event</a>      </div>
+      <div class="navbar__actions">
+        <a href="https://instagram.com/its.nooma" class="navbar__icon-link" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+        <a href="reservasi.html" class="btn btn--accent btn--sm">Reservasi</a>
+      </div>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- â”€â”€ Mobile Menu â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+    <nav>
+      <a href="index.html"     class="mobile-menu__link">Home</a>
+      <a href="menu.html"      class="mobile-menu__link">Menu</a>
+      <a href="about.html"     class="mobile-menu__link" aria-current="page">About</a>
+      <a href="event.html"     class="mobile-menu__link">Event</a>
+      <a href="reservasi.html" class="mobile-menu__link">Reservasi</a>
+    </nav>
+    <div class="mobile-menu__bottom">
+      <a href="reservasi.html" class="btn btn--accent">Reservasi Sekarang</a>
+      <div class="mobile-menu__socials">
+        <a href="https://instagram.com/its.nooma" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+        <a href="https://tiktok.com/@its.nooma" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.77a8.27 8.27 0 0 0 4.84 1.55V6.87a4.85 4.85 0 0 1-1.07-.18z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- â”€â”€ Page Hero â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+    <header class="page-hero grain">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb__sep" aria-hidden="true">â€º</span>
+          <span aria-current="page">About</span>
+        </nav>
+        <span class="page-hero__tag t-label">Our Story</span>
+        <h1 class="t-h1 page-hero__title">Our Story</h1>
+        <p class="page-hero__sub t-body-lg">Born from a simple idea â€” a cafÃ© that feels like a second home.</p>
+      </div>
+    </header>
+
+    <!-- â”€â”€ Brand Story â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+    <section class="brand-story section grain" aria-labelledby="story-heading">
+      <div class="container brand-story__inner">
+        <span class="brand-story__est" aria-hidden="true">EST. 2024</span>
+        <div class="brand-story__content reveal">
+          <span class="section-label">The Beginning</span>
+          <h2 class="t-h2 brand-story__heading" id="story-heading">More Than Just<br/>a Place to Eat</h2>
+          <p class="brand-story__text">Nooma was born from a simple idea â€” that a cafÃ© should feel like a second home. Positioned in the heart of Prapen, South Surabaya, Nooma blends the warmth of Indonesian hospitality with the boldness of global culinary influences.</p>
+          <p class="brand-story__text">Every dish, every drink, and every corner of the space is designed to make you feel like you belong. Whether you're here to work, gather, celebrate, or simply slow down â€” Nooma is your place.</p>
+          <p class="brand-story__text">We believe great food isn't just about flavor â€” it's about memory, connection, and the people across the table from you. That's why we obsess over every detail: from the sourcing of our coffee beans to the texture of each dessert.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- â”€â”€ Values â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+    <section class="values" aria-labelledby="values-heading">
+      <div class="container">
+        <span class="section-label reveal">What We Stand For</span>
+        <h2 class="t-h2 reveal" id="values-heading" style="margin-bottom:var(--space-12);">Three Things<br/>We Never Compromise</h2>
+
+        <div class="values__grid">
+
+          <div class="value-card reveal">
+            <span class="value-card__icon" aria-hidden="true">ðŸ½ï¸</span>
+            <span class="value-card__number">01</span>
+            <h3 class="value-card__heading">Bold Flavors</h3>
+            <p class="value-card__text">We don't do boring. Every plate is crafted with intentional, layered flavors â€” drawing from Indonesian heritage and global culinary technique. Each menu item earns its place.</p>
+          </div>
+
+          <div class="value-card reveal reveal--delay-1">
+            <span class="value-card__icon" aria-hidden="true">ðŸ </span>
+            <span class="value-card__number">02</span>
+            <h3 class="value-card__heading">Warm Spaces</h3>
+            <p class="value-card__text">Indoor, semi-outdoor, private meeting rooms â€” every space is designed for every kind of gathering. Whether it's a solo work session or a full team dinner, we've built room for it.</p>
+          </div>
+
+          <div class="value-card reveal reveal--delay-2">
+            <span class="value-card__icon" aria-hidden="true">ðŸ¤</span>
+            <span class="value-card__number">03</span>
+            <h3 class="value-card__heading">Real Community</h3>
+            <p class="value-card__text">From weekly Saturday events to daily conversations at our counter, Nooma is built around people. We're not just a cafÃ© â€” we're a gathering point for the Surabaya community.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- â”€â”€ Space Features â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+    <section class="spaces section" aria-labelledby="spaces-heading">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">Our Spaces</span>
+          <h2 class="t-h2" id="spaces-heading">A Space<br/>for Every Occasion</h2>
+        </div>
+
+        <div class="spaces__grid">
+
+          <div class="space-card reveal reveal--delay-1">
+            <span class="space-card__icon" aria-hidden="true">ðŸª‘</span>
+            <h3 class="space-card__name">Indoor Dining</h3>
+            <p class="space-card__desc">Air-conditioned main dining area with moody ambient lighting. Seats up to 40 guests comfortably.</p>
+          </div>
+
+          <div class="space-card reveal reveal--delay-2">
+            <span class="space-card__icon" aria-hidden="true">ðŸŒ¿</span>
+            <h3 class="space-card__name">Semi-Outdoor</h3>
+            <p class="space-card__desc">Open-air section with natural light and greenery. Perfect for casual daytime visits or evening gatherings.</p>
+          </div>
+
+          <div class="space-card reveal reveal--delay-3">
+            <span class="space-card__icon" aria-hidden="true">ðŸ’¼</span>
+            <h3 class="space-card__name">Meeting Room</h3>
+            <p class="space-card__desc">Private room for up to 20 guests. Equipped with projector, whiteboard, AC, sound system, and dedicated catering menu.</p>
+          </div>
+
+          <div class="space-card reveal reveal--delay-1">
+            <span class="space-card__icon" aria-hidden="true">ðŸ“¸</span>
+            <h3 class="space-card__name">Photobooth</h3>
+            <p class="space-card__desc">Dedicated photo spot with curated backdrops. Great for content, celebrations, and everyday memories.</p>
+          </div>
+
+          <div class="space-card reveal reveal--delay-2">
+            <span class="space-card__icon" aria-hidden="true">ðŸ™</span>
+            <h3 class="space-card__name">Musholla</h3>
+            <p class="space-card__desc">Private prayer room available for all guests. Clean, accessible, and well-maintained.</p>
+          </div>
+
+          <div class="space-card reveal reveal--delay-3">
+            <span class="space-card__icon" aria-hidden="true">ðŸš—</span>
+            <h3 class="space-card__name">Ample Parking</h3>
+            <p class="space-card__desc">Spacious parking area for cars and motorcycles. No more circling the block â€” just arrive and settle in.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- â”€â”€ CTA â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+    <section class="about-cta section" aria-label="Call to action">
+      <div class="container">
+        <h2 class="t-h2 about-cta__heading reveal">Come see it<br/>for yourself.</h2>
+        <div class="btn-group reveal reveal--delay-1" style="justify-content:center;">
+          <a href="reservasi.html" class="btn btn--accent btn--lg">Reservasi</a>
+          <a href="menu.html"      class="btn btn--ghost btn--lg">Lihat Menu</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- â”€â”€ Footer â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__brand-logo">NOOMA</a>
+          <p class="footer__tagline">Taste of Belonging</p>
+          <div class="footer__socials">
+            <a href="https://instagram.com/its.nooma" class="footer__social-link" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a href="https://tiktok.com/@its.nooma" class="footer__social-link" target="_blank" rel="noopener" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.77a8.27 8.27 0 0 0 4.84 1.55V6.87a4.85 4.85 0 0 1-1.07-.18z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Navigasi</p>
+          <nav class="footer__nav" aria-label="Footer navigation">
+            <a href="index.html"     class="footer__nav-link">Home</a>
+            <a href="menu.html"      class="footer__nav-link">Menu</a>
+            <a href="about.html"     class="footer__nav-link">About</a>
+            <a href="event.html"     class="footer__nav-link">Event</a>
+            <a href="reservasi.html" class="footer__nav-link">Reservasi</a>
+          </nav>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Info</p>
+          <div class="footer__info-item">Jl. Raya Prapen No. 40<br/>Surabaya</div>
+          <div class="footer__info-item">Senin â€“ Minggu<br/>08.00 â€“ 22.00</div>
+          <div class="footer__info-item">+62 858-0038-4040</div>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Reservasi</p>
+          <p style="font-size:0.875rem;color:var(--clr-muted);margin-bottom:var(--space-5);line-height:1.6;">Meja tersedia setiap hari. Reservasi via WhatsApp untuk pengalaman terbaik.</p>
+          <a href="https://wa.me/6285800384040" class="btn btn--accent btn--sm" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">Â© 2025 Nooma Prapen Â· All rights reserved</p>
+        <div class="footer__bottom-links">
+          <a href="#" class="footer__bottom-link">@its.nooma</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

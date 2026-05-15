@@ -1,0 +1,203 @@
+/* ============================================================
+   NOOMA — pages/about.css
+   ============================================================ */
+
+/* ── Brand Story ─────────────────────────────────────────── */
+.brand-story {
+  background-color: var(--clr-bg);
+}
+
+.brand-story__inner {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: clamp(var(--space-8), 6vw, var(--space-24));
+  align-items: start;
+}
+
+.brand-story__est {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 700;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--clr-divider);
+  letter-spacing: 0.1em;
+  user-select: none;
+  flex-shrink: 0;
+  align-self: stretch;
+}
+
+.brand-story__content {
+  max-width: 60ch;
+}
+
+.brand-story__heading {
+  margin-bottom: var(--space-6);
+}
+
+.brand-story__text {
+  color: rgba(245, 240, 232, 0.75);
+  font-size: 1.0625rem;
+  font-weight: 300;
+  line-height: 1.85;
+}
+
+.brand-story__text + .brand-story__text {
+  margin-top: var(--space-5);
+}
+
+@media (max-width: 640px) {
+  .brand-story__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-story__est {
+    writing-mode: horizontal-tb;
+    transform: none;
+    font-size: 3rem;
+  }
+}
+
+/* ── Values ──────────────────────────────────────────────── */
+.values {
+  background-color: var(--clr-surface);
+  border-top: 1px solid var(--clr-divider);
+  border-bottom: 1px solid var(--clr-divider);
+}
+
+.values__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-1);
+}
+
+.value-card {
+  padding: var(--space-10) var(--space-8);
+  border-right: 1px solid var(--clr-divider);
+  transition: background-color var(--duration) var(--ease);
+}
+
+.value-card:last-child {
+  border-right: none;
+}
+
+.value-card:hover {
+  background-color: var(--clr-surface-2);
+}
+
+.value-card__icon {
+  font-size: 1.75rem;
+  margin-bottom: var(--space-5);
+  display: block;
+}
+
+.value-card__number {
+  font-family: var(--font-serif);
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--clr-accent);
+  margin-bottom: var(--space-3);
+  display: block;
+}
+
+.value-card__heading {
+  font-family: var(--font-serif);
+  font-size: 1.375rem;
+  font-weight: 600;
+  margin-bottom: var(--space-4);
+  color: var(--clr-text);
+}
+
+.value-card__text {
+  font-size: 0.9375rem;
+  color: var(--clr-muted);
+  line-height: 1.65;
+  font-weight: 300;
+}
+
+@media (max-width: 768px) {
+  .values__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .value-card {
+    border-right: none;
+    border-bottom: 1px solid var(--clr-divider);
+    padding: var(--space-8) 0;
+  }
+
+  .value-card:last-child {
+    border-bottom: none;
+  }
+}
+
+/* ── Space Features ──────────────────────────────────────── */
+.spaces {
+  background-color: var(--clr-bg);
+}
+
+.spaces__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+  margin-top: var(--space-10);
+}
+
+.space-card {
+  background-color: var(--clr-surface);
+  border: 1px solid var(--clr-divider);
+  border-radius: var(--radius-md);
+  padding: var(--space-7) var(--space-6);
+  transition: border-color var(--duration) var(--ease),
+              transform var(--duration) var(--ease);
+}
+
+.space-card:hover {
+  border-color: rgba(201, 169, 110, 0.3);
+  transform: translateY(-2px);
+}
+
+.space-card__icon {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-4);
+}
+
+.space-card__name {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--clr-text);
+  margin-bottom: var(--space-2);
+}
+
+.space-card__desc {
+  font-size: 0.8125rem;
+  color: var(--clr-muted);
+  line-height: 1.55;
+}
+
+@media (max-width: 1024px) {
+  .spaces__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .spaces__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── About CTA ───────────────────────────────────────────── */
+.about-cta {
+  background-color: var(--clr-surface);
+  border-top: 1px solid var(--clr-divider);
+  text-align: center;
+}
+
+.about-cta__heading {
+  margin-bottom: var(--space-8);
+}

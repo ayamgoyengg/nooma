@@ -1,0 +1,525 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Menu Nooma Prapen â€” Bold fusion dishes dari makanan berat, dessert, hingga specialty coffee." />
+  <title>Menu â€” Nooma Prapen</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages/menu.css" />
+</head>
+<body>
+
+  <!-- â”€â”€ Navbar â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+  <nav class="navbar is-scrolled" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar__inner container">
+      <a href="index.html" class="navbar__logo">NOOMA</a>
+      <div class="navbar__links">
+        <a href="index.html"      class="navbar__link">Home</a>
+        <a href="menu.html"       class="navbar__link" aria-current="page">Menu</a>
+        <a href="about.html"      class="navbar__link">About</a>
+        <a href="event.html"      class="navbar__link">Event</a>      </div>
+      <div class="navbar__actions">
+        <a href="https://instagram.com/its.nooma" class="navbar__icon-link" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+        <a href="reservasi.html" class="btn btn--accent btn--sm">Reservasi</a>
+      </div>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- â”€â”€ Mobile Menu â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+    <nav>
+      <a href="index.html"     class="mobile-menu__link">Home</a>
+      <a href="menu.html"      class="mobile-menu__link" aria-current="page">Menu</a>
+      <a href="about.html"     class="mobile-menu__link">About</a>
+      <a href="event.html"     class="mobile-menu__link">Event</a>
+      <a href="reservasi.html" class="mobile-menu__link">Reservasi</a>
+    </nav>
+    <div class="mobile-menu__bottom">
+      <a href="reservasi.html" class="btn btn--accent">Reservasi Sekarang</a>
+      <div class="mobile-menu__socials">
+        <a href="https://instagram.com/its.nooma" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+        <a href="https://tiktok.com/@its.nooma" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.77a8.27 8.27 0 0 0 4.84 1.55V6.87a4.85 4.85 0 0 1-1.07-.18z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- â”€â”€ Page Hero â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+    <header class="page-hero grain">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb__sep" aria-hidden="true">â€º</span>
+          <span aria-current="page">Menu</span>
+        </nav>
+        <span class="page-hero__tag t-label">Our Menu</span>
+        <h1 class="t-h1 page-hero__title">Our Menu</h1>
+        <p class="page-hero__sub t-body-lg">Bold flavors. Local roots. Global soul.</p>
+      </div>
+    </header>
+
+    <!-- â”€â”€ Filter Tabs â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+    <div class="menu-filters" role="tablist" aria-label="Menu categories">
+      <div class="container menu-filters__inner">
+        <button class="filter-tab is-active" data-filter="all"          role="tab" aria-selected="true">All</button>
+        <button class="filter-tab"           data-filter="makanan"       role="tab" aria-selected="false">Makanan Berat</button>
+        <button class="filter-tab"           data-filter="camilan"       role="tab" aria-selected="false">Camilan &amp; Snack</button>
+        <button class="filter-tab"           data-filter="dessert"       role="tab" aria-selected="false">Dessert</button>
+        <button class="filter-tab"           data-filter="minuman"       role="tab" aria-selected="false">Minuman</button>
+        <button class="filter-tab"           data-filter="kopi"          role="tab" aria-selected="false">Kopi &amp; Specialty</button>
+      </div>
+    </div>
+
+    <!-- â”€â”€ Menu Grid â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+    <section class="menu-section">
+      <div class="container">
+        <div class="menu-grid" id="menu-grid">
+
+          <!-- Makanan Berat -->
+          <article class="menu-item reveal" data-category="makanan">
+            <div class="menu-item__img"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Makanan Berat</span>
+              <h2 class="menu-item__name">Nooma Signature Rice Bowl</h2>
+              <p class="menu-item__desc">Braised short rib, garlic butter rice, pickled vegetables</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 68.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="makanan">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#321c0e,#4a2a10,#2a1a0c);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Makanan Berat</span>
+              <h2 class="menu-item__name">Smoky Beef Rendang Pasta</h2>
+              <p class="menu-item__desc">Linguine, rendang ragu, fried shallot</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 72.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="makanan">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#1e2820,#2a3828,#1a2018);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Makanan Berat</span>
+              <h2 class="menu-item__name">Grilled Chicken Sambal Matah</h2>
+              <p class="menu-item__desc">Free-range chicken, Balinese raw sambal, steamed rice</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 65.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="makanan">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#1a2030,#202840,#181c28);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Makanan Berat</span>
+              <h2 class="menu-item__name">Teriyaki Salmon Don</h2>
+              <p class="menu-item__desc">Glazed salmon, sushi rice, edamame, sesame</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 78.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="makanan">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#2c2010,#3e2c14,#241c0c);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Makanan Berat</span>
+              <h2 class="menu-item__name">Nooma Wagyu Burger</h2>
+              <p class="menu-item__desc">Wagyu beef patty, caramelized onion, truffle aioli, brioche</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 85.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="makanan">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#1c2214,#28301c,#181e12);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Makanan Berat</span>
+              <h2 class="menu-item__name">Mushroom Aglio Olio</h2>
+              <p class="menu-item__desc">Wild mushroom, garlic confit, parmesan, sourdough</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 58.000</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Camilan & Snack -->
+          <article class="menu-item reveal" data-category="camilan">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#2e2410,#402e14,#26200e);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Camilan &amp; Snack</span>
+              <h2 class="menu-item__name">Truffle Parmesan Fries</h2>
+              <p class="menu-item__desc">Double-fried, truffle oil, parmesan, herbs</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 42.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="camilan">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#22201a,#302c22,#1c1a14);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Camilan &amp; Snack</span>
+              <h2 class="menu-item__name">Crispy Tofu Bao</h2>
+              <p class="menu-item__desc">Steamed bun, crispy tofu, cucumber, hoisin</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 38.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="camilan">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#201c14,#2e2818,#1a1810);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Camilan &amp; Snack</span>
+              <h2 class="menu-item__name">Chicken Gyoza</h2>
+              <p class="menu-item__desc">Pan-fried dumplings, ponzu sauce</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 45.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="camilan">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#2a1e10,#3a2c16,#22180c);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Camilan &amp; Snack</span>
+              <h2 class="menu-item__name">Nooma Nachos</h2>
+              <p class="menu-item__desc">House chips, cheese sauce, jalapeÃ±o, sour cream</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 48.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="camilan">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#1e2418,#2a3220,#18201a);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Camilan &amp; Snack</span>
+              <h2 class="menu-item__name">Edamame Hummus</h2>
+              <p class="menu-item__desc">Edamame hummus, pita chips, olive oil</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 35.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="camilan">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#1e1c18,#2a2822,#161412);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Camilan &amp; Snack</span>
+              <h2 class="menu-item__name">Crispy Calamari</h2>
+              <p class="menu-item__desc">Lemon aioli, smoked paprika</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 52.000</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dessert -->
+          <article class="menu-item reveal" data-category="dessert">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#1e2418,#282e1c,#181c14);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Dessert</span>
+              <h2 class="menu-item__name">Matcha Tiramisu</h2>
+              <p class="menu-item__desc">Ceremonial matcha, mascarpone, ladyfingers</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 42.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="dessert">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#2e2010,#3c2c14,#261a0c);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Dessert</span>
+              <h2 class="menu-item__name">Burnt Basque Cheesecake</h2>
+              <p class="menu-item__desc">Classic Spanish cheesecake, seasonal compote</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 45.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="dessert">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#24100c,#341810,#1c0e0a);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Dessert</span>
+              <h2 class="menu-item__name">Nooma Lava Cake</h2>
+              <p class="menu-item__desc">Warm chocolate cake, vanilla ice cream</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 38.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="dessert">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#2c2010,#402e14,#261c0c);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Dessert</span>
+              <h2 class="menu-item__name">Mango Sticky Rice Parfait</h2>
+              <p class="menu-item__desc">Thai-inspired, mango, coconut cream, sticky rice</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 36.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="dessert">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#1c2418,#242e20,#161c14);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Dessert</span>
+              <h2 class="menu-item__name">Pandan Panna Cotta</h2>
+              <p class="menu-item__desc">Pandan infused, coconut milk, palm sugar caramel</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 35.000</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Minuman -->
+          <article class="menu-item reveal" data-category="minuman">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#20180c,#2e2410,#1a160a);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Minuman</span>
+              <h2 class="menu-item__name">Cold Brew Gula Aren</h2>
+              <p class="menu-item__desc">24-hour cold brew, Javanese palm sugar</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 32.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="minuman">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#141824,#1c2230,#101420);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Minuman</span>
+              <h2 class="menu-item__name">Nooma Signature Lemonade</h2>
+              <p class="menu-item__desc">Yuzu, lemon, rosemary syrup, soda</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 28.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="minuman">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#1a2018,#242c20,#141a12);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Minuman</span>
+              <h2 class="menu-item__name">Matcha Latte</h2>
+              <p class="menu-item__desc">Ceremonial grade matcha, oat milk</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 35.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="minuman">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#162014,#1e2c1c,#121a10);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Minuman</span>
+              <h2 class="menu-item__name">Coconut Pandan Fizz</h2>
+              <p class="menu-item__desc">Coconut water, pandan, soda, lime</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 30.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="minuman">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#241018,#341620,#1c0e14);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Minuman</span>
+              <h2 class="menu-item__name">Strawberry Basil Soda</h2>
+              <p class="menu-item__desc">Fresh strawberry, basil, sparkling water</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 28.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="minuman">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#241a0c,#342614,#1c1408);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Minuman</span>
+              <h2 class="menu-item__name">Bandrek Spice Latte</h2>
+              <p class="menu-item__desc">Traditional bandrek, espresso, steamed milk</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 33.000</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kopi & Specialty -->
+          <article class="menu-item reveal" data-category="kopi">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#1c1408,#28200e,#141008);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Kopi &amp; Specialty</span>
+              <h2 class="menu-item__name">Espresso</h2>
+              <p class="menu-item__desc">Double shot, Flores Bajawa beans</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 25.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="kopi">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#20180a,#2e240e,#181408);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Kopi &amp; Specialty</span>
+              <h2 class="menu-item__name">Nooma Signature Coffee</h2>
+              <p class="menu-item__desc">Espresso, coconut water, gula aren, tonic</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 38.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="kopi">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#1e160a,#2c200e,#18120a);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Kopi &amp; Specialty</span>
+              <h2 class="menu-item__name">V60 Single Origin</h2>
+              <p class="menu-item__desc">Rotating seasonal origin, pour-over</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 40.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="kopi">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#1a1408,#26200e,#141008);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Kopi &amp; Specialty</span>
+              <h2 class="menu-item__name">Flat White</h2>
+              <p class="menu-item__desc">Ristretto, microfoam milk</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 32.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="kopi">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#1a2018,#24281e,#141a12);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Kopi &amp; Specialty</span>
+              <h2 class="menu-item__name">Dirty Matcha</h2>
+              <p class="menu-item__desc">Espresso shot over matcha latte</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 40.000</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-item reveal reveal--delay-1" data-category="kopi">
+            <div class="menu-item__img" style="background:linear-gradient(135deg,#1c1408,#2a2010,#16100c);"></div>
+            <div class="menu-item__body">
+              <span class="menu-item__category">Kopi &amp; Specialty</span>
+              <h2 class="menu-item__name">Affogato</h2>
+              <p class="menu-item__desc">Double espresso over vanilla ice cream</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">Rp 38.000</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="menu-empty" aria-live="polite">
+            <p>Tidak ada item dalam kategori ini.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- â”€â”€ Order Strip â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+    <section class="order-strip" aria-label="Online order">
+      <div class="container order-strip__inner">
+        <p class="order-strip__text">Mau pesan online?</p>
+        <div class="order-strip__actions">
+          <a href="#" class="btn btn--ghost">GoFood</a>
+          <a href="#" class="btn btn--ghost">GrabFood</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- â”€â”€ Footer â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__brand-logo">NOOMA</a>
+          <p class="footer__tagline">Taste of Belonging</p>
+          <div class="footer__socials">
+            <a href="https://instagram.com/its.nooma" class="footer__social-link" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a href="https://tiktok.com/@its.nooma" class="footer__social-link" target="_blank" rel="noopener" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.77a8.27 8.27 0 0 0 4.84 1.55V6.87a4.85 4.85 0 0 1-1.07-.18z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Navigasi</p>
+          <nav class="footer__nav" aria-label="Footer navigation">
+            <a href="index.html"     class="footer__nav-link">Home</a>
+            <a href="menu.html"      class="footer__nav-link">Menu</a>
+            <a href="about.html"     class="footer__nav-link">About</a>
+            <a href="event.html"     class="footer__nav-link">Event</a>
+            <a href="reservasi.html" class="footer__nav-link">Reservasi</a>
+          </nav>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Info</p>
+          <div class="footer__info-item">Jl. Raya Prapen No. 40<br/>Surabaya</div>
+          <div class="footer__info-item">Senin â€“ Minggu<br/>08.00 â€“ 22.00</div>
+          <div class="footer__info-item">+62 858-0038-4040</div>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Reservasi</p>
+          <p style="font-size:0.875rem;color:var(--clr-muted);margin-bottom:var(--space-5);line-height:1.6;">Meja tersedia setiap hari. Reservasi via WhatsApp untuk pengalaman terbaik.</p>
+          <a href="https://wa.me/6285800384040" class="btn btn--accent btn--sm" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">Â© 2025 Nooma Prapen Â· All rights reserved</p>
+        <div class="footer__bottom-links">
+          <a href="#" class="footer__bottom-link">@its.nooma</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
+
